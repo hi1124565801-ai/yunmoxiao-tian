@@ -15,7 +15,6 @@ export function Hero() {
           {siteConfig.name}
           <span lang="zh-CN">{siteConfig.chineseName}</span>
         </h1>
-        <p lang="zh-CN">北京大学英语语言文学专业，辅修社会学</p>
       </div>
       <div className={secondPortrait ? "portrait-pair" : "profile-photo"}>
         <div className="portrait-frame">
