@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1909" height="1280" viewBox="0 0 1909 1280"
+     role="img" aria-labelledby="title description" font-family="'Times New Roman', 'Liberation Serif', Times, serif"
+     font-size="31" text-anchor="middle" fill="#111">
+  <title id="title">Organized Variation</title>
+  <desc id="description">Across outlets, participants and staff turn the same arrangements into different activities and relationships. Over time, participation builds skills and ties and reshapes who can take part. Local organizing carries these changes into the next round of participation.</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20"
+            refX="19.5" refY="10" orient="auto">
+      <path d="M0 0 19.5 10 0 20Z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect width="1909" height="1280" fill="white"/>
+  <text x="954.5" y="70" font-size="56" font-weight="bold" textLength="493" lengthAdjust="spacingAndGlyphs">Organized Variation</text>
+  <text x="954.5" y="123" font-size="34" font-style="italic" textLength="1207" lengthAdjust="spacingAndGlyphs">How a chain bar replicates a participatory model across places and sustains it over time</text>
+
+  <g fill="none" stroke="#555" stroke-width="2.2">
+    <rect x="78.5" y="165.5" width="1752" height="328.5"/>
+    <rect x="78.5" y="558.5" width="1752" height="508.2"/>
+  </g>
+  <g fill="none" stroke="#222" stroke-width="2.6">
+    <rect x="109.5" y="252.5" width="497" height="210.7"/>
+    <rect x="693.5" y="252.5" width="553" height="210.7"/>
+    <rect x="1311" y="252.5" width="488.5" height="210.7"/>
+    <rect x="120.7" y="645.5" width="791.6" height="151.6"/>
+    <rect x="996.7" y="645.5" width="791.6" height="151.6"/>
+    <rect x="294.8" y="892.6" width="1319.4" height="137.6"/>
+  </g>
+
+  <g font-weight="bold" font-size="38">
+    <text x="954.5" y="219" textLength="1056" lengthAdjust="spacingAndGlyphs">Spatial Dimension — Replication and the Generation of Variation</text>
+    <text x="954.5" y="612" textLength="1240" lengthAdjust="spacingAndGlyphs">Temporal Dimension — The Continuation and Reproduction of Participation</text>
+  </g>
+  <g font-weight="bold" font-size="35">
+    <text x="358" y="306">Replicated Participation</text>
+    <text x="358" y="348">Arrangements</text>
+    <text x="970" y="306">Participants’ Contributions</text>
+    <text x="970" y="348">× Staff Organizing</text>
+    <text x="1555.2" y="300.5">Varied Activities and</text>
+    <text x="1555.2" y="342.5" textLength="374" lengthAdjust="spacingAndGlyphs">Relationships (Variation)</text>
+    <text x="516.5" y="702">Participation Builds</text>
+    <text x="1392.5" y="702">Participation Reshapes Conditions</text>
+    <text x="954.5" y="949">Continuing Local Organizing Work</text>
+  </g>
+  <text x="358" y="401.5" textLength="440" lengthAdjust="spacingAndGlyphs">Bartender shifts · Event invitations</text>
+  <text x="358" y="438">· Notebooks</text>
+  <text x="970" y="401.5">Interests / skills / ties ×</text>
+  <text x="970" y="438">Coordination / support / selection</text>
+  <text x="1555.2" y="407">Outlets A, B, C, D, E, …</text>
+  <text x="516.5" y="755">Skills · Ties · Shared experience</text>
+  <text x="1392.5" y="755" textLength="735" lengthAdjust="spacingAndGlyphs">Access · Schedules · Motivation · Participant composition</text>
+  <text x="954.5" y="996.5">Recruitment · Scheduling · Activity support · Contacting participants</text>
+
+  <g fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round">
+    <path d="M516.5 797.1V847.7H1392.5V797.1 M954.5 1030.2V1117.2"/>
+    <g marker-end="url(#arrow)">
+      <path d="M606.5 357.9H692"/>
+      <path d="M1246.5 357.9H1309.5"/>
+      <path d="M970 463.2V557"/>
+      <path d="M954.5 847.7V891"/>
+      <path d="M954.5 1117.2H36.5V357.9H108"/>
+      <path d="M954.5 1117.2H1872.5V357.9H1801"/>
+    </g>
+  </g>
+  <g font-style="italic">
+    <text x="954.5" y="1165" font-size="33">Next Round of Participation</text>
+    <text x="954.5" y="1243.5" font-size="37" textLength="944" lengthAdjust="spacingAndGlyphs">A Process of Generating, Absorbing, and Sustaining Variation</text>
+  </g>
+</svg>
