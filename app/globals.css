@@ -2843,7 +2843,6 @@ main {
 .study-abstract summary { cursor: pointer; color: var(--pine); font-weight: 600; }
 .study-abstract p { max-width: 78ch; margin: 0.85rem 0 0.4rem; }
 .mechanism, .field-gallery { margin: 2rem 0 0; }
-.mechanism { max-width: 54rem; }
 .mechanism-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 0.7rem; }
 .outlet-selector button, .mechanism-heading button { cursor: pointer; border: 1px solid var(--line); border-radius: 3px; background: var(--warm-white); color: var(--pine); font-size: 0.875rem; padding: 0.45rem 0.75rem; }
 .outlet-selector button[aria-pressed=true], .mechanism-heading button[aria-pressed=true] { background: var(--pine); color: var(--warm-white); }
