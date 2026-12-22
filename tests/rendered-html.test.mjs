@@ -77,6 +77,9 @@ test("renders the research list without project-detail links", async () => {
   const html = await response.text();
 
   assert.match(html, /Organized Variation: Replication and Customer-Created Experiences/);
+  assert.match(html, /Accepted · Oral Presentation/);
+  assert.match(html, /XXI ISA World Congress of Sociology/);
+  assert.match(html, /Same Format, Changing Relationships: Organizational Replication in a Chinese Bar Chain/);
   assert.match(html, /China–Africa Fashion Power/);
   assert.match(html, /Cross-Cultural Adaptation/);
   assert.doesNotMatch(html, /View Project|Read More/);
