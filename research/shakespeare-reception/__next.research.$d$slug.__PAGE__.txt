@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
 2:I[25326,["/yunmoxiao-tian/_next/static/chunks/07x_-8kn5rxm3.js","/yunmoxiao-tian/_next/static/chunks/00dwf3xlex0q5.js"],"OutletBoundary"]
 3:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"children":[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=/yunmoxiao-tian/research/#shakespeare-reception"}],["$","p",null,{"children":["$","a",null,{"href":"/yunmoxiao-tian/research/#shakespeare-reception","children":["Continue to ","the research project"]}]}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Fu61FGYvS9Plig_iUZF3Q"}
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"children":[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=/yunmoxiao-tian/research/#shakespeare-reception"}],["$","p",null,{"children":["$","a",null,{"href":"/yunmoxiao-tian/research/#shakespeare-reception","children":["Continue to ","the research project"]}]}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Yhpx0rH-8nQpacieneT9G"}
 4:null
