@@ -33,7 +33,9 @@ test("server-renders the academic homepage", async () => {
   assert.match(html, /Peking University/);
   assert.match(html, /easily distracted by a good story/);
   assert.match(html, /little worlds that exist alongside my own/);
-  assert.match(html, /turn my curiosities into research projects/);
+  assert.match(html.replace(/<[^>]+>/g, ""), /turn my curiosities into research projects/);
+  assert.match(html, /href="\/photography"[^>]*>take photographs<\/a>/);
+  assert.match(html, /href="\/research"[^>]*>research projects<\/a>/);
   assert.match(html, /Tian Yunmoxiao/);
   assert.match(html, /application\/ld\+json/);
   assert.match(html, /ProfilePage/);
