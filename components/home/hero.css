@@ -8,7 +8,7 @@
 .journal-paper {
   position: absolute;
   z-index: -1;
-  inset: 0 -50vw;
+  inset: 0 calc(50% - 50vw);
   background-color: #faf7ed;
   pointer-events: none;
 }
@@ -104,7 +104,10 @@
   position: absolute;
   inset: 0;
   transform: rotate(3.8deg);
-  background: #fffcf4;
+  background-color: #fffcf4;
+  background-position: 50% 42%;
+  background-size: cover;
+  background-clip: padding-box;
   box-shadow: 0 1px 3px #3c31152b, 0 14px 24px -10px #543b1c47, 0 30px 46px -22px #49321833;
   border: clamp(6px, 1vw, 12px) solid #fffdf7;
   border-bottom-width: clamp(12px, 2.5vw, 30px);
@@ -129,11 +132,11 @@
 .pressed-poppies {
   position: absolute;
   width: 54%;
-  height: auto;
+  aspect-ratio: 240 / 440;
+  background-size: 100% 100%;
   right: -21%;
   bottom: -12%;
   transform-origin: 10% 98%;
-  filter: drop-shadow(1px 3px 2px #593d2229);
   pointer-events: none;
 }
 
@@ -168,16 +171,16 @@
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .profile-identity, :where(.profile-bio) p { animation: journal-appear .72s ease-out backwards; }
-  .bio-opening { animation-delay: .09s; }
-  .bio-interests { animation-delay: .17s; }
-  .bio-closing { animation-delay: .25s; }
+  .profile-identity, :where(.profile-bio) p { animation: journal-appear .55s ease-out backwards; }
+  .bio-opening { animation-delay: .06s; }
+  .bio-interests { animation-delay: .11s; }
+  .bio-closing { animation-delay: .16s; }
   .bio-closing a { transition: color .25s, text-underline-offset .25s; }
-  .profile-intro h1 svg path { animation: pen-stroke .9s .45s ease-in-out backwards; }
-  .portrait-frame { animation: pin-photo 1.12s cubic-bezier(.21,.85,.31,1) backwards; transition: transform .6s; }
-  .pressed-poppies { animation: lay-flowers 1.8s .3s ease-out backwards; transition: transform .8s; }
-  .swallows { animation: fly-in 2.6s cubic-bezier(.21,.69,.24,1) backwards; }
-  .near-wing, .far-wing { transform-origin: 34px 35px; animation: wingbeat .68s ease-in-out 3; }
+  .profile-intro h1 svg path { animation: pen-stroke .78s .32s ease-in-out backwards; }
+  .portrait-frame { animation: pin-photo .85s cubic-bezier(.22,.75,.3,1) backwards; transition: transform .55s; }
+  .pressed-poppies { animation: lay-flowers 1.1s .14s ease-out backwards; transition: transform .65s; }
+  .swallows { animation: fly-in 2.1s cubic-bezier(.22,.62,.3,1) backwards; }
+  .near-wing, .far-wing { transform-origin: 34px 35px; animation: wingbeat .78s ease-in-out 2; }
   .far-wing { animation-delay: .04s; }
 
   @media (hover:hover) {
@@ -187,21 +190,21 @@
 }
 
 @keyframes journal-appear {
-  from { opacity: 0; transform: translateY(10px); }
+  from { opacity: .25; transform: translateY(5px); }
 }
 @keyframes pen-stroke {
   from { stroke-dashoffset: 1; }
   to { stroke-dashoffset: 0; }
 }
 @keyframes pin-photo {
-  from { opacity: 0; transform: translateY(-18px) rotate(9deg); }
+  from { opacity: .3; translate: 0 -9px; rotate: 3deg; }
 }
 @keyframes lay-flowers {
-  0% { opacity: 0; transform: rotate(12deg) translateY(14px); }
-  60% { opacity: 1; transform: rotate(-3deg); }
+  0% { opacity: 0; rotate: 7deg; translate: 0 7px; }
+  65% { opacity: 1; rotate: -1.5deg; }
 }
 @keyframes fly-in {
-  from { opacity: 0; transform: translate(75%, -48%) scale(.66); }
+  from { opacity: 0; transform: translate(48%, -28%); }
   40% { opacity: 1; }
 }
 @keyframes wingbeat {

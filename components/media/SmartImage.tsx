@@ -14,12 +14,21 @@ type SmartImageProps = {
   height?: number;
   sizes?: string;
   priority?: boolean;
+  fadeIn?: boolean;
   original?: boolean;
   className?: string;
 };
 
+// Cached images may already be visible when React attaches. Never hide them again.
+function fadePendingImage(image: HTMLImageElement | null) {
+  if (!image || image.complete || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const reveal = () => image.animate({ opacity: [0, 1] }, { duration: 280, easing: "ease-out" });
+  image.addEventListener("load", reveal, { once: true });
+  return () => image.removeEventListener("load", reveal);
+}
+
 export function SmartImage({
-  src, alt, fill, width, height, sizes, priority, original, className,
+  src, alt, fill, width, height, sizes, priority, fadeIn, original, className,
 }: SmartImageProps) {
   const [failedPreview, setFailedPreview] = useState("");
   const [failedOriginal, setFailedOriginal] = useState("");
@@ -41,6 +50,7 @@ export function SmartImage({
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
+      ref={fadeIn ? fadePendingImage : undefined}
       src={widths ? `${base}.${widths[widths.length - 1]}.webp` : withBasePath(src)}
       srcSet={candidates}
       sizes={widths ? sizes ?? "100vw" : undefined}

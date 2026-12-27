@@ -2,7 +2,7 @@ import Link from "next/link";
 import { SmartImage } from "@/components/media/SmartImage";
 import previewWidths from "@/lib/image-preview-widths.json";
 import { siteConfig } from "@/data/site";
-import { withBasePath } from "@/lib/sitePath";
+import "@/lib/home-art.css";
 import "./hero.css";
 
 function Swallows() {
@@ -43,7 +43,7 @@ export function Hero() {
 
   return (
     <section className={secondPortrait ? "profile-intro profile-intro--pair" : "profile-intro"} aria-labelledby="home-title">
-      <div className="journal-paper" aria-hidden="true" style={{ backgroundImage: `url(${withBasePath("/images/paper-grain.svg")})` }} />
+      <div className="journal-paper" aria-hidden="true" />
       <div className="profile-identity">
         <h1 id="home-title">
           {givenName}{" "}
@@ -59,7 +59,7 @@ export function Hero() {
       <div className={secondPortrait ? "portrait-pair" : "profile-photo"}>
         <Swallows />
         <div className="portrait-frame">
-          <SmartImage src={original} alt="Yunmoxiao Tian standing on a bridge" fill priority
+          <SmartImage src={original} alt="Yunmoxiao Tian standing on a bridge" fill priority fadeIn
             sizes={secondPortrait ? "(max-width: 620px) 30vw, 155px" : "(max-width: 640px) 28vw, (max-width: 1080px) 31vw, 316px"} />
         </div>
         {secondPortrait && (
@@ -68,7 +68,7 @@ export function Hero() {
               fill sizes="(max-width: 620px) 38vw, 196px" />
           </div>
         )}
-        <SmartImage src="/images/profile-poppies.svg" alt="" className="pressed-poppies" width={240} height={440} />
+        <span className="pressed-poppies" aria-hidden="true" />
       </div>
       <div className="profile-bio">
         <p className="bio-opening">I&apos;m easily distracted by a good story, an unfamiliar street, or a conversation that takes an unexpected turn. I like asking questions, sometimes more than people expect me to.</p>

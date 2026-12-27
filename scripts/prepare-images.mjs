@@ -1,4 +1,4 @@
-import { mkdir, readdir, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import sharp from "sharp";
 
@@ -43,3 +43,17 @@ const lines = Object.keys(manifest).sort().map(key =>
   `  ${JSON.stringify(key)}: [${manifest[key].join(", ")}]`
 );
 await writeFile("lib/image-preview-widths.json", "{\n" + lines.join(",\n") + "\n}\n");
+
+// Keep the first frame self-contained. The responsive portrait replaces this small
+// preview in place, and the browser never has to run the paper noise filter.
+const portrait = await sharp("public/images/profile/yunmoxiao-main.jpg")
+  .autoOrient().resize(112).webp({ quality: 48 }).toBuffer();
+const paper = await sharp("public/images/paper-grain.svg")
+  .flatten({ background: "#faf7ed" }).resize(72).png({ palette: true, colours: 8 }).toBuffer();
+const poppies = await readFile("public/images/profile-poppies.svg", "utf8");
+
+await writeFile("lib/home-art.css", [
+  `.journal-paper { background-image: url("data:image/png;base64,${paper.toString("base64")}"); }`,
+  `.portrait-frame:first-of-type { background-image: url("data:image/webp;base64,${portrait.toString("base64")}"); }`,
+  `.pressed-poppies { background-image: url("data:image/svg+xml,${encodeURIComponent(poppies)}"); }`,
+].join("\n") + "\n");
